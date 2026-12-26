@@ -1,8 +1,8 @@
 custom-shader = ~/.config/ghostty/cursor_trail.glsl
 theme = Kitty Default
 
+alpha-blending = linear
 gtk-single-instance = false
-
 window-inherit-working-directory = false
 
 # Keybinds
@@ -38,19 +38,17 @@ background-opacity = 0.9
 background-blur = false
 
 # Scrolling
-scrollback-limit = 10000
+scrollback-limit = 100000
 
 # Font
 font-size = 11
-font-family = "Monaspace Krypton"
-font-style = "Medium"
-font-family-bold = "Monaspace Krypton"
-font-style-bold = "Bold"
-font-family-italic = "Monaspace Krypton"
-font-style-italic = "Medium Italic"
-font-family-bold-italic = "Monaspace Krypton"
-font-style-bold-italic = "Bold Italic"
+font-family = OpenMono Nerd
+font-style = Regular
+font-style-bold = Bold
+font-style-italic = Regular Italic
+font-style-bold-italic = Bold Italic
 adjust-cell-height = -1
+font-feature = -calt
 
 # Cursor
 shell-integration-features = no-cursor

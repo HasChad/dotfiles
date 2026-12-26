@@ -2,40 +2,34 @@
 // https://zed.dev/docs/configuring-zed
 
 {
-    "theme": {
-        "mode": "dark",
-        "light": "One Light",
-        "dark": "VSCode Dark Modern"
-    },
-    "icon_theme": {
-        "mode": "light",
-        "light": "Material Icon Theme",
-        "dark": "Material Icon Theme"
-    },
+    "theme": "VSCode Dark Modern",
+    "icon_theme": "Material Icon Theme",
 
-    "buffer_font_family": "Monaspace Krypton",
+    "buffer_font_family": "OpenMono",
     "buffer_line_height": "standard",
-    "buffer_font_size": 14.0,
+    "buffer_font_size": 15,
+    "buffer_font_features": { "calt": false },
     "ui_font_family": ".SystemUIFont",
     "ui_font_size": 16,
 
     "colorize_brackets": true,
     "format_on_save": "on",
+    "autosave": "on_focus_change",
     "tab_size": 4,
     "show_wrap_guides": true,
+    "preferred_line_length": 100,
     "wrap_guides": [100],
+    "soft_wrap": "editor_width",
 
     "minimap": {
         "show": "always",
     },
-
     "diagnostics": {
         "inline": {
             "enabled": true,
-            "max_severity": null,
+            "max_severity": "warning",
         },
     },
-
     "tabs": {
         "file_icons": true,
         "show_diagnostics": "all",
@@ -51,9 +45,26 @@
         "dock": "left",
     },
     "title_bar": {
-        "show_menus": false, // change to true when they fix the titlebar
-        "show_branch_name": false,
-        "show_project_items": false,
+        "show_menus": false,
+    },
+    "status_bar": {
+        "experimental.show": true,
+    },
+
+    "helix_mode": true,
+    "relative_line_numbers": "enabled",
+    "current_line_highlight": "all",
+    "auto_signature_help": true,
+    "indent_guides": {
+        "enabled": true,
+        "coloring": "indent_aware",
+    },
+    "vim": {
+        "cursor_shape": {
+            "normal": "block",
+            "insert": "bar",
+            "visual": "underline",
+        },
     },
 
     "disable_ai": true,

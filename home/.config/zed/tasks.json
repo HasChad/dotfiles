@@ -40,4 +40,15 @@
         "show_summary": true,
         "show_command": true,
     },
+
+    {
+        "label": "Zig build run (no focus)",
+        "command": "zig",
+        "args": ["build", "run"],
+        "cwd": "$ZED_WORKTREE_ROOT",
+        "use_new_terminal": false,
+        "allow_concurrent_runs": false,
+        "reveal": "no_focus",
+        "hide": "never",
+    },
 ]

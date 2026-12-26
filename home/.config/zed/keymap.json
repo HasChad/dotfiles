@@ -1,52 +1,31 @@
-// Zed Keymap
-// https://zed.dev/docs/key-bindings
-
 [
   {
-    "context": "Workspace",
+    "context": "Editor && (vim_mode == helix_normal || vim_mode == helix_select) && !VimWaiting && !menu",
     "bindings": {
-      // "shift shift": "file_finder::Toggle"
+      "ctrl-j": "editor::MoveLineDown",
+      "ctrl-k": "editor::MoveLineUp",
+      "ctrl-shift-j": "editor::DuplicateLineDown",
+      "ctrl-shift-k": "editor::DuplicateLineUp",
+      "shift-h": "pane::ActivatePreviousItem",
+      "shift-l": "pane::ActivateNextItem",
+      "alt-q": "pane::CloseActiveItem",
+      "space w": "workspace::Save",
+      "space q": "workspace::CloseWindow"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == helix_normal && !VimWaiting && !menu",
+    "bindings": {
+      "escape": [
+        "workspace::SendKeystrokes",
+        "; ,"
+      ]
     }
   },
   {
     "context": "Editor && vim_mode == insert",
     "bindings": {
-      // "j k": "vim::NormalBefore"
-    }
-  },
-  {
-    "context": "(Workspace && debugger_stopped)",
-    "bindings": {
-      "alt-t": "debugger::Continue"
-    }
-  },
-  {
-    "context": "Workspace",
-    "bindings": {
-      "alt-t": "debugger::Rerun"
-    }
-  },
-  {
-    "context": "Workspace",
-    "bindings": {
-      "f5": [
-        "task::Rerun",
-        {
-          "reevaluate_context": true
-        }
-      ]
-    }
-  },
-  {
-    "context": "Workspace",
-    "bindings": {
-      "alt-f5": "task::Spawn"
-    }
-  },
-  {
-    "context": "(Workspace && debugger_stopped)",
-    "bindings": {
-      "f5": null
+      "ctrl-c": "editor::ShowSignatureHelp"
     }
   }
 ]
