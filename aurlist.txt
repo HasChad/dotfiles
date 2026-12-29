@@ -1,2 +1,3 @@
 atlauncher-bin
 zen-browser-bin
+helium-browser-bin

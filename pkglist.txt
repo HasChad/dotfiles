@@ -38,4 +38,3 @@ steam
 gamemode
 
 inter-font
-otf-monaspace

@@ -21,9 +21,7 @@ $ ./install.sh
 ## AppImage Apps
 [Gear Lever](https://github.com/mijorus/gearlever) AppImage manager
 - Krita
-- Helium
 - Blockbench
-- Friction
 - Slade
 - Trenchbroom
 

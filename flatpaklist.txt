@@ -4,4 +4,3 @@ com.github.tchx84.Flatseal
 it.mijorus.gearlever
 com.heroicgameslauncher.hgl
 dev.vencord.Vesktop
-io.github.flattool.Warehouse
